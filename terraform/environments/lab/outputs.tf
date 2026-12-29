@@ -26,3 +26,13 @@ output "public_route_table_id" {
   description = "ID of the public route table"
   value       = module.networking.public_route_table_id
 }
+
+output "bastion_security_group_id" {
+  description = "ID of the bastion security group"
+  value       = module.security_groups.bastion_security_group_id
+}
+
+output "private_host_security_group_id" {
+  description = "ID of the private host security group"
+  value       = module.security_groups.private_host_security_group_id
+}
