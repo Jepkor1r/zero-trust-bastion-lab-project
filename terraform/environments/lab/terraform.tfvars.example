@@ -1,0 +1,4 @@
+aws_region = "eu-north-1"
+
+# Replace with your actual public IPv4 address in /32 CIDR notation.
+trusted_ip = "203.0.113.25/32"
